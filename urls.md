@@ -32,6 +32,7 @@
 - [Talos Intelligence Blog](https://blog.talosintelligence.com/feed)
 - [VirusTotal Blog](https://blog.virustotal.com/feeds/posts/default)
 - [Infostealers by Hudson Rock](https://www.infostealers.com/learn-info-stealers/feed)
+- [Dark Radar Threat Reports](https://darkradar.com/feed/reports.xml)
 - [CSO Online](https://www.csoonline.com/index.rss)
 - [Infosecurity Magazine](https://www.infosecurity-magazine.com/rss/news/)
 - [Schneier on Security](https://www.schneier.com/feed/atom/)
